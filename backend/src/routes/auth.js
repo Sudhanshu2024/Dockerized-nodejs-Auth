@@ -5,5 +5,5 @@ const {registerUser, login} = require('../controllers/user');
 console.log(registerUser);
 router.post('/register', registerUser);
 router.post('/login', login);
-router.get('/protected', (req, res) => res.json({ message: 'latest route accessed successfully' }));
+router.get('/protected', (req, res) => res.json({ message: 'CI/CD route accessed successfully' }));
 module.exports = router;
